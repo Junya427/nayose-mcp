@@ -1,0 +1,13 @@
+{
+  "name": "nayose-mcp",
+  "version": "0.1.0",
+  "description": "日本語の名寄せ（振込名義・会社名の表記ゆれ）と入金消込を行う MCP サーバー。依存ゼロ。",
+  "type": "module",
+  "bin": { "nayose-mcp": "src/server.js" },
+  "main": "src/nayose.js",
+  "files": ["src"],
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "japanese", "nayose", "reconciliation", "名寄せ", "入金消込"],
+  "license": "MIT"
+}
